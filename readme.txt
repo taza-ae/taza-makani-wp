@@ -37,7 +37,7 @@ Adds up what a tenant in Dubai pays before the keys. The Ejari, DEWA and housing
 
 ### Open Data & Documentation
 
-Made by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. The Makani conversion follows our open-source [makani](https://github.com/taza-ae/makani) library. Source and issues: [github.com/taza-ae/taza-makani-wp](https://github.com/taza-ae/taza-makani-wp). More: [taza.ae/open-data](https://taza.ae/open-data/).
+Made by [Taza](https://taza.ae/), the best map of Dubai property: open, free, with AI chat. The Makani conversion follows our open-source [makani](https://github.com/taza-ae/makani) library. Source and issues: [github.com/taza-ae/taza-makani-wp](https://github.com/taza-ae/taza-makani-wp). More: [taza.ae/open-data](https://taza.ae/open-data/).
 
 Dubai Municipality, the Dubai Land Department and DEWA have not reviewed or endorsed this plugin. The calculator gives an estimate for planning, not advice.
 

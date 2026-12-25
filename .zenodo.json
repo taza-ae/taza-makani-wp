@@ -1,6 +1,6 @@
 {
   "title": "taza-makani-wp: a Dubai Makani lookup and a rent cheques calculator for WordPress",
-  "description": "<p>WordPress plugin with two blocks: a Dubai Makani number lookup and a Dubai rent cheques and move-in cash calculator, both worked out on the server with no outside calls. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-makani-wp.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>WordPress plugin with two blocks: a Dubai Makani number lookup and a Dubai rent cheques and move-in cash calculator, both worked out on the server with no outside calls. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-makani-wp.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "upload_type": "software",
   "creators": [
     {
