@@ -4,6 +4,8 @@
 
 # taza-makani-wp: a Dubai Makani lookup and a rent cheques calculator for WordPress
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637024.svg)](https://doi.org/10.5281/zenodo.25637024)
+
 [![CI](https://github.com/taza-ae/taza-makani-wp/actions/workflows/ci.yml/badge.svg)](https://github.com/taza-ae/taza-makani-wp/actions/workflows/ci.yml)
 
 A WordPress plugin with two blocks for sites about Dubai: one turns a Makani number into coordinates, the other adds up
@@ -14,6 +16,8 @@ tracking, no scripts or fonts loaded from elsewhere.
 about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [The two blocks](#the-two-blocks) · [Install](#install) · [Dubai or Hatta](#dubai-or-hatta) · [Where the figures come from](#where-the-figures-come-from) · [How to credit](#how-to-credit)
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637024)
 
 ## The two blocks
 
@@ -101,6 +105,19 @@ you, we would be glad if you did.
 Apps, websites, AI products and articles that use this plugin: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), taza-makani-wp
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637024
+
+```bibtex
+@misc{taza_taza_makani_wp,
+  author       = {{Taza}},
+  title        = {taza-makani-wp: a Dubai Makani lookup and a rent cheques calculator for WordPress},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/taza-makani-wp}},
+  doi          = {10.5281/zenodo.25637024},
+  note         = {Source: Taza (https://taza.ae), taza-makani-wp}
+}
+```
 
 The code is under the GPL, version 2 or later ([LICENSE](LICENSE)), so the licence notice is all that is required; nothing else is asked
 beyond the licence. Makani is Dubai Municipality's addressing system: when you show Makani numbers, name Dubai

@@ -15,6 +15,7 @@ version: "1.0.0"
 date-released: "2026-12-25"
 url: "https://github.com/taza-ae/taza-makani-wp"
 repository-code: "https://github.com/taza-ae/taza-makani-wp"
+doi: "10.5281/zenodo.25637024"
 license: GPL-2.0-or-later
 keywords:
   - Makani
