@@ -8,15 +8,15 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Offline Dubai 10-digit Makani coordinate lookup and Dubai rental cheque move-in cost calculator — shortcodes, Gutenberg blocks, zero external calls.
+A Dubai Makani number lookup and a Dubai rent cheques calculator. Shortcodes and blocks, worked out on your server.
 
 == Description ==
 
-**Taza Makani Lookup & Dubai Rent Cheques** adds two 100% offline Dubai utility widgets (shortcodes and Gutenberg blocks) to any WordPress site — without API keys, external HTTP requests, or user tracking.
+**Taza Makani Lookup & Dubai Rent Cheques** adds two blocks (also shortcodes) for sites about Dubai. Both are worked out in PHP on your own server: no API keys, no outside requests, no tracking.
 
 ### 1. Offline Dubai Makani Decoder (`[taza_makani_lookup]`)
 
-Every building entrance in Dubai carries a 10-digit Makani plate (for example `26132 87899` or `30032 95320`). This plugin converts Makani numbers to WGS 84 latitude/longitude and full MGRS Zone 40R references locally in pure PHP using the Krueger Transverse Mercator series (sub-millimetre projection accuracy).
+Every building entrance in Dubai carries a 10-digit Makani plate (for example `26132 87899` or `30032 95320`). This plugin converts Makani numbers to WGS 84 latitude/longitude and full MGRS Zone 40R references locally in pure PHP using the Krueger Transverse Mercator series (the projection is accurate to well under a millimetre; the point returned is the grid point the number names, to about a metre).
 
 * Supports Western (`30032 95320`) and Eastern Arabic (`٣٠٠٣٢ ٩٥٣٢٠`) digits, hyphens, and `Makani No.` / `مكاني` prefixes.
 * Automatically detects the ~100 km MGRS square overlap between mainland Dubai (`CN`) and Hatta (`DN`) and displays both readings.
@@ -24,7 +24,7 @@ Every building entrance in Dubai carries a 10-digit Makani plate (for example `2
 
 ### 2. Dubai Rental Cheque & Move-In Cash Calculator (`[taza_dubai_rent_cheques]`)
 
-Helps tenants and landlords estimate upfront "cash before keys" requirements in Dubai using official Dubai Land Department (Ejari), DEWA, and Dubai Municipality fee schedules:
+Adds up what a tenant in Dubai pays before the keys. The Ejari, DEWA and housing fee figures are the published fees of the Dubai Land Department, DEWA and Dubai Municipality; the security deposit and the broker's commission are market custom, and the contract sets them. Each figure is listed with its source in [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs).
 
 * First rent cheque and remaining cheque schedule (1, 2, 4, 6, or 12 cheques).
 * Refundable security deposit (5% unfurnished or 10% furnished) and DEWA deposit (AED 2,000 flat / AED 4,000 villa).
@@ -32,16 +32,18 @@ Helps tenants and landlords estimate upfront "cash before keys" requirements in 
 
 ### Privacy & Compliance
 
-* **Zero telemetry:** no phone-home requests, no analytics, no external scripts or fonts.
+* **No telemetry:** no requests to any outside server, no analytics, no scripts or fonts loaded from elsewhere.
 * **No unsolicited links:** optional attribution (`show_credit="yes"`) is disabled by default.
 
 ### Open Data & Documentation
 
-Maintained by [Taza Open Data](https://taza.ae/open-data/) based on the open-source [makani](https://github.com/taza-ae/makani) specification.
+Made by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. The Makani conversion follows our open-source [makani](https://github.com/taza-ae/makani) library. Source and issues: [github.com/taza-ae/taza-makani-wp](https://github.com/taza-ae/taza-makani-wp). More: [taza.ae/open-data](https://taza.ae/open-data/).
+
+Dubai Municipality, the Dubai Land Department and DEWA have not reviewed or endorsed this plugin. The calculator gives an estimate for planning, not advice.
 
 == Installation ==
 
-1. Upload the `taza-makani-wp` folder to `/wp-content/plugins/` or install via the WordPress Plugins screen.
+1. Upload the plugin ZIP on **Plugins → Add New → Upload Plugin**, or copy the `taza-makani-wp` folder to `/wp-content/plugins/`.
 2. Activate the plugin through the **Plugins** menu.
 3. Insert the **Dubai Makani Lookup** or **Dubai Rent Cheques Calculator** Gutenberg block, or use `[taza_makani_lookup]` and `[taza_dubai_rent_cheques]` in any post or page.
 
@@ -49,7 +51,7 @@ Maintained by [Taza Open Data](https://taza.ae/open-data/) based on the open-sou
 
 = Does this plugin make external API calls or send visitor data anywhere? =
 
-No. All MGRS Zone 40R coordinate conversions and Dubai rental cheque calculations run entirely on your WordPress server in PHP.
+No. The coordinate conversion and the rent calculation run on your WordPress server in PHP.
 
 = How does it handle Hatta Makani numbers? =
 
@@ -57,7 +59,7 @@ Because a 10-digit Makani code omits the 2-letter 100 km MGRS square prefix, cod
 
 = Can I hide or show the attribution link? =
 
-Attribution is disabled by default (`show_credit="no"`). Site owners who wish to credit the open data catalog may opt in via the block sidebar toggle or `show_credit="yes"`.
+Attribution is disabled by default (`show_credit="no"`). Site owners who wish to credit Taza may opt in via the block sidebar toggle or `show_credit="yes"`.
 
 == Screenshots ==
 

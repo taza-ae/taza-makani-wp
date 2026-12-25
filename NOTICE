@@ -1,0 +1,16 @@
+taza-makani-wp
+Source: Taza (https://taza.ae), taza-makani-wp
+
+Code: GPL, version 2 or later (see LICENSE), copyright Taza.
+Pictures in img/ and .github/: CC BY 4.0, Taza.
+
+The fee figures of the rent cheques calculator are those of dubai-move-in-costs
+(https://github.com/taza-ae/dubai-move-in-costs), where each is listed with its source: Dubai Land
+Department (Ejari), DEWA and Dubai Municipality. None of these bodies has reviewed or endorsed this plugin.
+
+Makani is the addressing system of Dubai Municipality. This code is independent: it follows
+the public MGRS grid maths and ships no Makani register. When you show Makani numbers, name
+Dubai Municipality, as its Makani open-data terms ask:
+https://www.dm.gov.ae/open-data/open-data-for-makani/
+
+Apps, websites and AI products that use this work: please link to https://taza.ae

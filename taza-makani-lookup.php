@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       Taza Makani Lookup & Dubai Rent Cheques
- * Plugin URI:        https://taza.ae/open-data/
- * Description:       Offline Dubai 10-digit Makani building entrance decoder (WGS 84 & MGRS 40R with Hatta collision detection) and Dubai rental cheque move-in cost calculator. Zero API keys, zero external requests.
+ * Plugin URI:        https://github.com/taza-ae/taza-makani-wp
+ * Description:       A Dubai Makani number lookup (WGS 84 and MGRS 40R, with both readings for Hatta numbers) and a Dubai rent cheques and move-in cash calculator. No API keys, no outside requests.
  * Version:           1.0.0
  * Requires at least: 6.2
  * Requires PHP:      8.0

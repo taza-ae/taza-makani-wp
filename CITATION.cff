@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), taza-makani-wp. If you use this software in research, please cite it as below."
+type: software
+title: "taza-makani-wp: a Dubai Makani lookup and a rent cheques calculator for WordPress"
+abstract: >-
+  WordPress plugin with two blocks and shortcodes. The first converts a Dubai Makani number to WGS 84 coordinates
+  and an MGRS reference in PHP, with the same steps as the makani library, and shows both readings for the Hatta
+  numbers that also fit the mainland. The second adds up what a tenant in Dubai pays before the keys: first cheque,
+  deposits, Ejari and DEWA fees and the broker's commission. No outside requests, no keys, no tracking.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://github.com/taza-ae/taza-makani-wp"
+repository-code: "https://github.com/taza-ae/taza-makani-wp"
+license: GPL-2.0-or-later
+keywords:
+  - Makani
+  - Dubai
+  - UAE
+  - WordPress
+  - plugin
+  - rent
+  - Ejari
+  - DEWA
