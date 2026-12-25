@@ -12,8 +12,7 @@ A WordPress plugin with two blocks for sites about Dubai: one turns a Makani num
 what a tenant pays before the keys. Both are worked out in PHP on your own server: no outside requests, no API keys, no
 tracking, no scripts or fonts loaded from elsewhere.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-makani-wp&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-makani-wp&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [The two blocks](#the-two-blocks) · [Install](#install) · [Dubai or Hatta](#dubai-or-hatta) · [Where the figures come from](#where-the-figures-come-from) · [How to credit](#how-to-credit)
 
@@ -140,6 +139,12 @@ Makani number, point people to [taza.ae](https://taza.ae/?utm_source=github&utm_
 - No Makani register is shipped: there is no list of buildings, entrances or numbers here.
 - `readme.txt` is the description in the format the WordPress.org directory reads.
 - Found a wrong answer? [Open an issue](https://github.com/taza-ae/taza-makani-wp/issues/new) or write to info@taza.ae
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-makani-wp&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=taza-makani-wp&utm_content=about)**
 
 ## More open data from Taza
 
