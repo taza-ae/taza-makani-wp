@@ -1,0 +1,100 @@
+.taza-makani-card {
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 18px;
+	max-width: 540px;
+	background: #ffffff;
+	color: #1d2327;
+	box-sizing: border-box;
+}
+
+.taza-makani-title {
+	margin: 0 0 12px;
+	font-size: 1.05rem;
+	line-height: 1.35;
+}
+
+.taza-makani-form {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 14px;
+}
+
+.taza-makani-form input[type="text"] {
+	flex: 1;
+	padding: 8px 10px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+}
+
+.taza-makani-form button,
+.taza-rent-submit {
+	padding: 8px 16px;
+	border: 0;
+	border-radius: 4px;
+	background: #0a58ca;
+	color: #ffffff;
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.taza-rent-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 10px 14px;
+	margin-bottom: 12px;
+}
+
+.taza-rent-grid label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 0.88rem;
+}
+
+.taza-rent-grid input,
+.taza-rent-grid select {
+	padding: 6px 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+}
+
+.taza-makani-dl {
+	margin: 12px 0 0;
+	display: grid;
+	grid-template-columns: minmax(140px, auto) 1fr;
+	gap: 6px 14px;
+	font-size: 0.94rem;
+}
+
+.taza-makani-dl dt {
+	color: #50575e;
+}
+
+.taza-makani-dl dd {
+	margin: 0;
+	text-align: right;
+}
+
+.taza-makani-error {
+	color: #b32d2e;
+	margin: 0;
+}
+
+.taza-makani-note {
+	margin: 10px 0 0;
+	padding: 8px 10px;
+	border-left: 3px solid #dba617;
+	background: #fcf9e8;
+	font-size: 0.88rem;
+}
+
+.taza-makani-links,
+.taza-makani-credit {
+	margin: 10px 0 0;
+	font-size: 0.86rem;
+}
+
+.taza-makani-credit {
+	color: #646970;
+}

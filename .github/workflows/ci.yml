@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  lint-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: PHP syntax check
+        run: |
+          php -v
+          find . -maxdepth 3 -name "*.php" -print0 | xargs -0 -n1 php -l
+
+      - name: JS syntax check
+        run: node --check assets/block.js
+
+      - name: Build WordPress plugin ZIP
+        run: |
+          mkdir -p dist/taza-makani-wp/assets
+          cp taza-makani-lookup.php readme.txt uninstall.php LICENSE dist/taza-makani-wp/
+          cp assets/block.js assets/style.css dist/taza-makani-wp/assets/
+          (cd dist && zip -r ../taza-makani-lookup-1.0.0.zip taza-makani-wp)
+          unzip -t taza-makani-lookup-1.0.0.zip
+          ls -lh taza-makani-lookup-1.0.0.zip
+
+      - name: Upload plugin ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: taza-makani-lookup-wp-zip
+          path: "taza-makani-lookup-1.0.0.zip"
